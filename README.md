@@ -1,2 +1,2 @@
 # kebutan
-tugas tugas praktikum pyt
+tugas tugas kecerdasan buatan
