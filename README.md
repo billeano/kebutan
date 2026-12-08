@@ -1,2 +1,2 @@
 # kebutan
-tugas tugas kecerdasan buatan
+KEcerdasan BUaTAN (kumpulan tugas)
